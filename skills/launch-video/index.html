@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>launch-video · free claude skill</title>
+<meta name="description" content="A free Claude skill that turns your app's screenshots into a 15-20 s launch video, made with code.">
+<link rel="icon" href="../../favicon.png">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header>
+  <img src="../../assets/avatar.png" alt="">
+  <div class="who"><a href="../../">← all skills</a> · <a href="https://x.com/nilokray" rel="noopener noreferrer">@nilokray</a></div>
+</header>
+
+<main>
+  <span class="tag">free claude skill · MIT</span>
+  <h1>launch-video</h1>
+  <p class="lede">give claude your app's screenshots. it writes the script, builds the video in html and renders it to mp4. the video below was made this way. 0 video credits.</p>
+
+  <video src="demo.mp4" poster="still.png" controls muted playsinline preload="metadata"></video>
+
+  <a class="btn" href="launch-video.zip" download>download the skill (.zip)</a>
+  <a class="btn ghost" href="https://github.com/nilokray/skills/tree/main/launch-video" rel="noopener noreferrer">view source</a>
+
+  <h3>what it does</h3>
+  <ul>
+    <li><b>shows your product in the first 2 seconds.</b> no logo intro.</li>
+    <li><b>writes a 4-6 shot script</b> with short on-screen text you can read with sound off.</li>
+    <li><b>builds the whole video as one html file</b>, so you can edit any word, colour or timing.</li>
+    <li><b>renders it to mp4</b> in 16:9, 1:1 or 9:16.</li>
+  </ul>
+
+  <h3>install</h3>
+  <ol>
+    <li>unzip and copy the <code>launch-video</code> folder into <code>~/.claude/skills/</code></li>
+    <li>you need node 18+, chrome and ffmpeg installed</li>
+    <li>in claude code, say:</li>
+  </ol>
+  <pre>make a launch video for my app. screenshots are in ./screens</pre>
+</main>
+
+<footer>made by <a href="https://x.com/nilokray" rel="noopener noreferrer">@nilokray</a>. more skills soon.</footer>
+</body>
+</html>
