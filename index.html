@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="color-scheme" content="dark">
-<title>Nilo: free Claude skills, tested before they ship</title>
-<meta name="description" content="Free Claude skills, each one run on a real project before it's listed. Copy the folder into ~/.claude/skills and ask Claude.">
+<meta name="color-scheme" content="light">
+<title>Nilo: free Claude skills, tested on real work</title>
+<meta name="description" content="Free Claude skills, each one run end to end on a real project before it's listed. Copy the folder into ~/.claude/skills and ask Claude.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nilokray.github.io/">
-<meta property="og:title" content="Free Claude skills, tested before they ship">
+<meta property="og:title" content="Free Claude skills, tested on real work">
 <meta property="og:description" content="Each skill is a folder you copy into ~/.claude/skills. Free and MIT licensed.">
 <meta property="og:image" content="https://nilokray.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@nilokray">
-<meta name="theme-color" content="#0E1A1F">
+<meta name="theme-color" content="#F3F3EE">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -23,93 +23,119 @@
 </head>
 <body>
 <header class="top">
-  <a class="me" href="./">Nilo</a>
-  <nav aria-label="Main">
-    <a class="opt" href="#use">How to use</a>
-    <a href="https://github.com/nilokray/skills" rel="noopener noreferrer">Source</a>
-    <a href="https://x.com/nilokray" rel="noopener noreferrer">@nilokray</a>
-  </nav>
+  <div class="wrap">
+    <a class="me" href="./"><img src="avatar.png" width="32" height="32" alt="">Nilo</a>
+    <nav class="tabs" aria-label="Main">
+      <a href="#skills" aria-current="page">Skills</a>
+      <a href="#tested">How it's tested</a>
+      <a href="#install">Install</a>
+      <a href="https://github.com/nilokray/skills" rel="noopener noreferrer">Source</a>
+    </nav>
+    <a class="x" href="https://x.com/nilokray" rel="noopener noreferrer">@nilokray</a>
+  </div>
 </header>
 
 <main>
-  <div class="stage">
-    <div class="title">
-      <h1>Free Claude skills, tested before they ship.</h1>
-      <p>1 on test, 1 up next, 3 on standby.</p>
+  <section class="hero wrap">
+    <div>
+      <span class="eyebrow">Free Claude skills · tested</span>
+      <h1>Free Claude skills, tested on real work.</h1>
+      <p class="lead">Each one runs end to end on a real project before it's listed. <span class="pd">The video on the right</span><span class="ph">The video below</span> is launch-video's own output. Free and MIT.</p>
+      <div class="act">
+        <a class="btn" href="skills/launch-video/">Get launch-video <i aria-hidden="true">→</i></a>
+        <a class="more" href="#tested">How it was tested</a>
+      </div>
     </div>
-    <div class="head">
-      <span class="slug">launch-video</span>
-      <h2>Your app's launch video, made by Claude.</h2>
-    </div>
-    <p class="pitch">Give it your screens: it writes a 5-shot script, builds the video in HTML and renders a 19-second MP4.</p>
-    <div class="actions">
-      <a class="btn" href="skills/launch-video/">Get it free</a>
-      <a class="more" href="skills/launch-video/#does">What it does</a>
-    </div>
-    <p class="for"><b>For you if</b> you shipped an app and lose an evening every time the launch post needs a video.</p>
-    <p class="meta">Free and MIT. Needs Node, Chrome and ffmpeg.</p>
-    <div class="monitor">
-      <video src="skills/launch-video/demo-vertical.mp4" poster="skills/launch-video/poster-vertical.jpg" autoplay muted loop playsinline preload="metadata" aria-label="The skill's own demo: a 19-second launch video for fernday, a sample plant-care app"></video>
-      <p class="third" aria-label="On test: the demo has 570 frames"><span class="k">On test</span><span class="v"><span class="lbl">frame </span><span class="count"></span>/570</span></p>
-    </div>
-  </div>
-
-  <ul class="lineup" aria-label="More skills">
-    <li>
-      <div class="panel"><div class="piece meter" aria-hidden="true"><i data-l="quality"></i><i data-l="price"></i><i data-l="speed"></i></div><p class="third next"><span class="k">Up next</span></p></div>
-      <span class="slug">model-picker</span>
-      <h2>The right model for the job.</h2>
-      <p class="pitch">Claude picks a model by quality, price and speed, from Artificial Analysis data.</p>
-      <p class="for"><b>For you if</b> you pay for the biggest model on tasks a cheaper one would do.</p>
-    </li>
-    <li>
-      <div class="panel"><div class="piece fan" aria-hidden="true"><i></i><i></i><i></i></div><p class="third"><span class="k">Standby</span></p></div>
-      <span class="slug">app-store-shots</span>
-      <h2>Store screenshots from your real screens.</h2>
-      <p class="pitch">Designed with code, in the sizes the store asks for.</p>
-      <p class="for"><b>For you if</b> your store page still shows plain screenshots.</p>
-    </li>
-    <li>
-      <div class="panel"><div class="piece check" aria-hidden="true"><i></i><i></i><i></i><i></i></div><p class="third"><span class="k">Standby</span></p></div>
-      <span class="slug">hig-check</span>
-      <h2>A design review against Apple's guidelines.</h2>
-      <p class="pitch">Claude checks your screens and lists what to fix, with the rule behind each one.</p>
-      <p class="for"><b>For you if</b> you want to catch what a reviewer would before they do.</p>
-    </li>
-    <li>
-      <div class="panel"><div class="piece fold" aria-hidden="true"><i></i><i></i><i></i></div><p class="third"><span class="k">Standby</span></p></div>
-      <span class="slug">ai-brief</span>
-      <h2>A model release in, the part that matters out.</h2>
-      <p class="pitch">One minute on what changed, what it costs and whether to switch.</p>
-      <p class="for"><b>For you if</b> a new model drops every week and you have no time for the thread.</p>
-    </li>
-  </ul>
-
-  <section id="use" aria-labelledby="use-h">
-    <h2 id="use-h">Using a skill</h2>
-    <p class="intro">You need Claude Code. Each skill lists anything else it needs.</p>
-    <ol class="steps">
-      <li><b>Download the folder</b><span>The .zip on the skill's page, or clone the repo from GitHub.</span></li>
-      <li><b>Copy it into your skills</b><span><code>~/.claude/skills/</code> on Mac and Linux, <code>%USERPROFILE%\.claude\skills\</code> on Windows.</span></li>
-      <li><b>Ask Claude</b><span>Say what you want in plain words. The skill takes it from there.</span></li>
-    </ol>
-<pre><span class="p">&gt; </span>make a launch video for my app. screenshots are in ./screens</pre>
+    <figure class="panel">
+      <div class="phone">
+        <video src="skills/launch-video/demo-vertical.mp4#t=2" poster="skills/launch-video/poster-vertical-2s.jpg" autoplay muted loop playsinline preload="metadata" aria-label="launch-video's own output: a 19-second launch video for fernday, a sample plant-care app"></video>
+        <img src="skills/launch-video/poster-vertical-2s.jpg" width="720" height="1280" alt="A frame of launch-video's own output: fernday, a sample plant-care app">
+      </div>
+      <figcaption class="run">
+        <header><b>/launch-video</b><span>fernday</span></header>
+        <p class="big">5 screens → <span>19 s video</span></p>
+        <ul>
+          <li><em>01</em>read screens<s><span>5 png</span></s><u aria-label="done">✓</u></li>
+          <li><em>02</em>write script<s><span>5 shots</span></s><u aria-label="done">✓</u></li>
+          <li><em>03</em>build<s><span>1 html</span></s><u aria-label="done">✓</u></li>
+          <li><em>04</em>render<s><span>570 frames</span></s><u aria-label="done">✓</u></li>
+        </ul>
+      </figcaption>
+    </figure>
   </section>
 
-  <section aria-labelledby="tested-h">
-    <h2 id="tested-h">What tested means here</h2>
-    <p class="intro">The one promise every skill on this page keeps.</p>
-    <ul class="promises">
-      <li><b>Run on a real project first</b><span>Before a skill is listed, it does its whole job on a real project, not a toy prompt.</span></li>
-      <li><b>The demo is the output</b><span>Every video and image on a skill page was made by that skill. Nothing re-cut by hand.</span></li>
-      <li><b>Measured, limits included</b><span>Render times and sizes are measured, and what it can't do is written down too.</span></li>
+  <section class="sec wrap" id="skills" aria-labelledby="skills-h">
+    <div class="head"><h2 id="skills-h">Skills</h2><p>1 live · 4 on the bench</p></div>
+    <ul class="cells">
+      <li class="live">
+        <a class="thumb" href="skills/launch-video/" tabindex="-1" aria-hidden="true"><img src="skills/launch-video/still-wide.jpg" width="1280" height="720" alt="" loading="lazy"></a>
+        <div class="txt">
+          <h3><a href="skills/launch-video/">launch-video</a> <span class="badge">New</span></h3>
+          <p>Your app's screens in, a 19-second launch video out.</p>
+          <p class="when"><b>When</b>you shipped something and the post needs a video.</p>
+          <a class="go" href="skills/launch-video/" aria-label="Get launch-video">Get it →</a>
+        </div>
+      </li>
+      <li>
+        <h3>model-picker <span class="badge next">Up next</span></h3>
+        <p>Claude picks the model by quality, price and speed, from Artificial Analysis data.</p>
+        <p class="when"><b>When</b>a new model is out and you want to know if it's worth switching.</p>
+      </li>
+      <li>
+        <h3>app-store-shots <span class="badge soon">Soon</span></h3>
+        <p>Store screenshots from your real screens, designed with code.</p>
+        <p class="when"><b>When</b>your app is ready and the store listing isn't.</p>
+      </li>
+      <li>
+        <h3>hig-check <span class="badge soon">Soon</span></h3>
+        <p>A design review against Apple's guidelines, with the rule behind each fix.</p>
+        <p class="when"><b>When</b>you want a second pair of eyes before you submit.</p>
+      </li>
+      <li>
+        <h3>ai-brief <span class="badge soon">Soon</span></h3>
+        <p>A model release in, one minute on what changed, what it costs and whether to switch.</p>
+        <p class="when"><b>When</b>a launch post says "state of the art" and you want the numbers.</p>
+      </li>
     </ul>
+    <div class="strip"><p><b>Next on the bench.</b> New skills go up on X first, with the video the skill made.</p><a href="https://x.com/nilokray" rel="noopener noreferrer">Follow @nilokray →</a></div>
+  </section>
+
+  <section class="sec wrap" id="tested" aria-labelledby="tested-h">
+    <div class="head"><h2 id="tested-h">How it's tested</h2><p class="say">Three promises every skill on this page keeps.</p></div>
+    <ul class="proofs">
+      <li><h3>Run on a real project first</h3><p>Before a skill is listed, it does its whole job on a real project, not a toy prompt.</p><p class="proof">fernday · 5 screens · run 3 Dec</p></li>
+      <li><h3>The demo is the output</h3><p>Every video and image on a skill's page was made by that skill. Nothing re-cut by hand.</p><figure><img src="skills/launch-video/poster-wide.jpg" width="171" height="96" alt="A frame from launch-video's demo.mp4" loading="lazy"><figcaption>frame from demo.mp4</figcaption></figure></li>
+      <li><h3>Measured, limits included</h3><p>Render times and sizes are measured, and what it can't do is written down too.</p><p class="proof">139 s render · measured on Windows</p></li>
+    </ul>
+  </section>
+
+  <section class="sec wrap" id="install" aria-labelledby="install-h">
+    <div class="panel install">
+      <div>
+        <h2 id="install-h">Running in a minute.</h2>
+        <ol class="steps">
+          <li><span>Download the folder from the skill's page, or clone the repo.</span></li>
+          <li><span>Copy it into your skills folder.<span class="paths"><small>macOS / Linux</small><code>~/.claude/skills/</code><small>Windows</small><code>%USERPROFILE%\.claude\skills\</code></span></span></li>
+          <li><span>Ask Claude in plain words. You need Claude Code; each skill lists anything else.</span></li>
+        </ol>
+      </div>
+      <div class="term">
+        <header aria-hidden="true"><i></i><i></i><i></i></header>
+<pre><span class="p">&gt; </span>make a launch video for my app.
+  screenshots are in ./screens</pre>
+        <a class="btn" href="skills/launch-video/">Get launch-video <i aria-hidden="true">→</i></a>
+      </div>
+    </div>
   </section>
 </main>
 
 <footer>
-  <span>Free and MIT licensed. Source on <a href="https://github.com/nilokray/skills" rel="noopener noreferrer">GitHub</a>.</span>
-  <span>New skills land on <a href="https://x.com/nilokray" rel="noopener noreferrer">X, @nilokray</a>.</span>
+  <div class="wrap">
+    <p class="word" aria-hidden="true">tested.</p>
+    <p>Nilo builds free Claude skills and tests what's new in AI. Nothing goes on this page until it has done its whole job on real work.</p>
+    <nav aria-label="Footer"><a href="#skills">Skills</a><a href="https://github.com/nilokray/skills" rel="noopener noreferrer">GitHub</a><a href="https://x.com/nilokray" rel="noopener noreferrer">X · @nilokray</a></nav>
+    <small>Free and MIT licensed.</small>
+  </div>
 </footer>
 </body>
 </html>
