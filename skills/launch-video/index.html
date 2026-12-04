@@ -5,160 +5,136 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#050506">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#faf8f4">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@nilokray">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../../favicon.png" sizes="32x32">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
-<link rel="preload" href="../../fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../page.css">
 <title>launch-video: a free Claude skill that turns your app's screens into a launch video | Nilo</title>
-<meta name="description" content="A free Claude skill by Nilo: your app's screens in, a 19-second launch video out. Tested on a real run: 570 frames, 139 s to render on a Windows PC. .zip 17 KB, MIT.">
+<meta name="description" content="A free Claude skill by Nilo: your app's screens in, a 19-second launch video out. Tested on a real run: 570 frames, 201 s to render on a Windows PC. .zip 17 KB, MIT.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="launch-video: a free Claude skill by Nilo">
 <meta property="og:description" content="Your app's screens in, a 19-second launch video out. Tested on a real run before it was listed.">
-<link rel="stylesheet" href="../../skill.css">
+<link rel="stylesheet" href="world.css">
+<script src="world.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="../../" aria-label="Nilo, home"><span class="mark" aria-hidden="true">ø<i></i></span>nilo</a>
-    <nav class="links" aria-label="Main">
-      <a href="../../#about">About</a>
-      <a href="../../#skills" aria-current="page">Skills</a>
-    </nav>
-    <a class="xl" href="https://x.com/nilokray" rel="noopener noreferrer">@nilokray</a>
-  </div>
-</header>
+<header class="bar"><div class="in"><a href="../../">← Nilo</a><span>Free skill · NLK 001 · out 3 Dec 2026</span></div></header>
 <main id="main">
 
-  <section class="lv-hero night" aria-labelledby="lv-h1">
-    <div class="wrap lv-grid">
-      <div class="lv-copy">
-        <p class="lv-tag"><span>Free skill · NLK 001</span>out 3 Dec 2026</p>
-        <h1 id="lv-h1">launch-video</h1>
-        <p class="lv-promise">Your app's screens in, a <span class="lv-nb">19-second</span> launch video out.</p>
-        <p class="lv-acts"><a class="btn lime" href="launch-video.zip" download>Download the skill <span aria-hidden="true">↓</span></a><a class="more" href="#tested">How it was tested</a></p>
-        <p class="lv-fine">.zip, 17 KB · MIT · needs Claude Code, Node 18+, Chrome and ffmpeg</p>
+  <section class="scene" aria-labelledby="h1">
+    <canvas class="sky" aria-hidden="true"></canvas><canvas class="gr" aria-hidden="true"></canvas>
+    <div class="in">
+      <div class="copy">
+        <p class="say">Your app's screens in. <em>A 19-second launch video out.</em></p>
+        <p class="acts"><a class="btn" href="launch-video.zip" download>Download the skill <span aria-hidden="true">↓</span></a><a class="more" href="#cut">See the 19 seconds</a></p>
+        <p class="fine">.zip, 17 KB · MIT · needs Claude Code, Node 18+, Chrome and ffmpeg</p>
       </div>
-      <figure class="lv-film">
-        <div class="lv-screen">
-          <video class="lv-play" src="demo-vertical.mp4" poster="poster-vertical-2s.jpg" width="720" height="1280" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback nofullscreen" preload="metadata" aria-label="The 19-second vertical launch video launch-video made for fernday, a sample plant-care app"></video>
-          <img class="lv-still" src="poster-vertical-2s.jpg" width="720" height="1280" alt="A frame of the 19-second vertical launch video launch-video made for fernday, a sample plant-care app">
+      <figure class="film">
+        <div class="frame">
+          <video src="demo-vertical.mp4" poster="poster-vertical.jpg" width="720" height="1280" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback nofullscreen" preload="metadata" aria-label="The 19-second vertical launch video the skill made for lowsun, a sample app about good light"></video>
+          <img src="poster-vertical.jpg" width="720" height="1280" alt="A frame of the 19-second vertical launch video the skill made for lowsun, a sample app about good light">
         </div>
-        <figcaption>Made by the skill, 9:16. fernday is a sample app, built to film this demo.</figcaption>
+        <figcaption>Made by the skill, 9:16. lowsun is a sample app, designed to film this demo.</figcaption>
       </figure>
+      <hr class="rule">
+      <h1 id="h1" class="serif">launch-video</h1>
     </div>
   </section>
 
-  <section class="sec bone" id="tested" aria-labelledby="tested-h">
-    <div class="wrap">
-      <header class="head">
-        <p class="kicker"><span>01</span>How it was tested</p>
-        <h2 id="tested-h">One real run before it was listed.</h2>
-        <p class="lede">Nothing goes up until it has done its whole job on a real project. For launch-video that project was fernday, on 3 Dec 2026.</p>
-      </header>
-      <ol class="lv-steps">
-        <li><span class="lv-n">01</span><h3>Spec</h3><p>The job in one line: your app's screens in, a 19-second launch video out. A script of 4 to 6 shots, one idea per shot.</p></li>
-        <li><span class="lv-n">02</span><h3>Build</h3><p>Claude Code wrote it: one folder of instructions and scripts. Claude builds each video as one HTML file, and Chrome renders it to MP4 with ffmpeg.</p></li>
-        <li><span class="lv-n">03</span><h3>Test</h3><p>A real run on fernday: 5 iPhone screens in, a 19 s video out in 3 sizes. 570 frames, 139 s to render on a Windows PC.</p></li>
-        <li><span class="lv-n">04</span><h3>Listed</h3><p>It did the whole job, so it went up as NLK 001 on 3 Dec 2026. The .zip is 17 KB.</p></li>
+  <section class="cut" id="cut" aria-labelledby="cut-h">
+    <div class="in">
+      <h2 id="cut-h" class="serif">Nineteen seconds, shot by shot.</h2>
+      <p class="lede">The skill writes a script of 4 to 6 shots, one idea per shot. These are frames from the video it made for lowsun, at the second each one plays.</p>
+      <ol class="rail" aria-label="The video, shot by shot">
+        <li><time>0.0 s</time><b>know when the light is good.</b><img src="shot-1.jpg" width="360" height="640" alt="Shot 1: the app's Today screen in a phone, 72 minutes until the golden hour" loading="lazy"></li>
+        <li><time>3.2 s</time><b>drag the day. the sky turns.</b><img src="shot-2.jpg" width="360" height="640" alt="Shot 2: the same screen at the golden hour, the sky turned orange" loading="lazy"></li>
+        <li><time>6.6 s</time><b>see where the sun sets.</b><img src="shot-3.jpg" width="360" height="640" alt="Shot 3: a compass showing the sunset at 236 degrees" loading="lazy"></li>
+        <li><time>9.7 s</time><b>an alert before it starts.</b><img src="shot-4.jpg" width="360" height="640" alt="Shot 4: a sheet that sets an alert 20 minutes before the golden hour" loading="lazy"></li>
+        <li><time>12.8 s</time><b>and the blue hour after.</b><img src="shot-5.jpg" width="360" height="640" alt="Shot 5: the Today screen after sunset, in blue" loading="lazy"></li>
+        <li><time>15.6 s</time><b>The end card, then back to frame one.</b><img src="shot-6.jpg" width="360" height="640" alt="The end card: lowsun, know when the light is good" loading="lazy"></li>
       </ol>
-      <ul class="lv-figs" aria-label="Measured on the test run, 3 Dec 2026">
-        <li><b>5</b><span>screens in</span></li>
-        <li><b>19 s</b><span>video out</span></li>
-        <li><b>570</b><span>frames</span></li>
-        <li><b>139 s</b><span>to render, Windows PC</span></li>
+    </div>
+  </section>
+
+  <section class="test" id="tested" aria-labelledby="test-h">
+    <div class="in">
+      <h2 id="test-h" class="serif">One real run before it was listed.</h2>
+      <p class="lede">Nothing goes up until it has done its whole job on a real project. This run was lowsun, on 4 Dec 2026.</p>
+      <ul class="figs" aria-label="Measured on the run, 4 Dec 2026">
+        <li><b>5</b><span>iPhone screens in</span></li>
+        <li><b>19<small>s</small></b><span>of video out, in 3 sizes</span></li>
+        <li><b>570</b><span>frames, 30 a second</span></li>
+        <li><b>201<small>s</small></b><span>to render 9:16, Windows PC</span></li>
+      </ul>
+      <ol class="how">
+        <li><h3>Spec</h3><p>The job in one line: your app's screens in, a 19-second launch video out.</p></li>
+        <li><h3>Build</h3><p>Claude Code wrote it: one folder of instructions and scripts.</p></li>
+        <li><h3>Test</h3><p>The run above. Chrome renders each frame and ffmpeg writes the MP4.</p></li>
+        <li><h3>Listed</h3><p>It did the whole job, so it is NLK 001. The .zip is 17 KB.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sizes" aria-labelledby="sizes-h">
+    <div class="in">
+      <h2 id="sizes-h" class="serif">One file, three shapes.</h2>
+      <p class="lede">The same HTML file renders to 16:9, 1:1 and 9:16. One frame from each render, at its true shape.</p>
+      <ul class="shapes">
+        <li><img src="size-16x9.jpg" width="960" height="540" alt="A frame from the 16:9 render: the compass screen in a phone beside the line see where the sun sets" loading="lazy"><p><b>16:9</b>wide</p></li>
+        <li><img src="size-1x1.jpg" width="540" height="540" alt="The same moment in the 1:1 render" loading="lazy"><p><b>1:1</b>square</p></li>
+        <li><img src="size-9x16.jpg" width="360" height="640" alt="The same moment in the 9:16 render" loading="lazy"><p><b>9:16</b>vertical</p></li>
       </ul>
     </div>
   </section>
 
-  <section class="sec" aria-labelledby="sizes-h">
-    <div class="wrap">
-      <header class="head">
-        <p class="kicker"><span>02</span>Sizes</p>
-        <h2 id="sizes-h">One file, three sizes.</h2>
-        <p class="lede">The same HTML file renders to 16:9, 1:1 and 9:16. One frame from each render of the fernday video, shown at its true shape.</p>
-      </header>
-      <ul class="lv-sizes">
-        <li class="r169"><img src="size-16x9.jpg" width="640" height="360" alt="A frame from the 16:9 render: the fernday plant screen in a phone beside the line each plant on its own schedule" loading="lazy"><p><b>16:9</b>wide</p></li>
-        <li class="r11"><img src="size-1x1.jpg" width="360" height="360" alt="The same moment in the 1:1 render" loading="lazy"><p><b>1:1</b>square</p></li>
-        <li class="r916"><img src="size-9x16.jpg" width="360" height="640" alt="The same moment in the 9:16 render" loading="lazy"><p><b>9:16</b>vertical</p></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="sec bone" aria-labelledby="does-h">
-    <div class="wrap">
-      <header class="head">
-        <p class="kicker"><span>03</span>What it does</p>
-        <h2 id="does-h">What it does, and what it won't.</h2>
-        <p class="lede">Read both before you download. The limits are part of the test.</p>
-      </header>
-      <div class="lv-two">
-        <div class="lv-panel">
-          <h3>What it does</h3>
-          <ol class="lv-list">
-            <li><span class="lv-m">01</span><b>Reads your screens.</b><span>Claude looks at the screenshots of your app.</span></li>
-            <li><span class="lv-m">02</span><b>Writes a script.</b><span>4 to 6 shots, one idea per shot.</span></li>
-            <li><span class="lv-m">03</span><b>Builds the video as one HTML file.</b><span>The whole video is that one file.</span></li>
-            <li><span class="lv-m">04</span><b>Renders it to MP4.</b><span>Chrome renders the file, ffmpeg writes the MP4.</span></li>
-          </ol>
-        </div>
-        <div class="lv-panel">
-          <h3>What it won't do</h3>
-          <ul class="lv-list">
-            <li><span class="lv-m">no</span><b>No voice-over.</b><span>Nothing in the video is spoken.</span></li>
-            <li><span class="lv-m">no</span><b>No music.</b><span>It adds no track.</span></li>
-            <li><span class="lv-m">no</span><b>No screen recording of a live app.</b><span>It works from your screenshots.</span></li>
-            <li><span class="lv-m">no</span><b>No stock footage.</b><span>No stock clips and no stock photos go in.</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec night" id="install" aria-labelledby="install-h">
-    <div class="wrap">
-      <header class="head">
-        <p class="kicker"><span>04</span>Install</p>
-        <h2 id="install-h">Running in three steps.</h2>
-        <p class="lede">A skill is one folder. Put it where Claude Code looks, then ask in plain words.</p>
-      </header>
-      <div class="lv-install">
-        <ol class="lv-how">
-          <li><span class="lv-n">1</span><div><b>Download and unzip.</b><p>You get one folder.</p></div></li>
-          <li><span class="lv-n">2</span><div><b>Copy it into your skills folder.</b>
-            <dl class="lv-paths"><dt>macOS, Linux</dt><dd><code>~/.claude/skills/</code></dd><dt>Windows</dt><dd><code>%USERPROFILE%\.claude\skills\</code></dd></dl></div></li>
-          <li><span class="lv-n">3</span><div><b>Ask Claude.</b><p>Point it at your screenshots.</p></div></li>
+  <section class="terms" aria-label="What it does and what it won't">
+    <div class="in two">
+      <div>
+        <h2 class="serif">What it does</h2>
+        <ol>
+          <li><i>1</i><b>Reads your screens.</b><span>Claude looks at the screenshots of your app.</span></li>
+          <li><i>2</i><b>Writes a script.</b><span>4 to 6 shots, one idea per shot.</span></li>
+          <li><i>3</i><b>Builds the video as one HTML file.</b><span>The whole video is that one file.</span></li>
+          <li><i>4</i><b>Renders it to MP4.</b><span>Chrome renders the file, ffmpeg writes the MP4.</span></li>
         </ol>
-        <div class="lv-term">
-          <p class="lv-say-l">Say this to Claude</p>
-          <p class="lv-say"><span aria-hidden="true">&gt; </span>make a launch video for my app. screenshots are in ./screens</p>
-          <a class="btn lime" href="launch-video.zip" download>Download the skill <span aria-hidden="true">↓</span></a>
-          <p class="lv-fine">.zip, 17 KB · needs Claude Code, Node 18+, Chrome and ffmpeg</p>
-        </div>
       </div>
-      <nav class="lv-on" aria-label="More from Nilo">
-        <a href="../../#about"><span class="lv-m">About</span><b>Who built it</b><span>Nilo, and how the skills are made. <i aria-hidden="true">→</i></span></a>
-        <a href="../../#skills"><span class="lv-m">The bench</span><b>What comes next</b><span>Video editing, web design, app design and design review. Each comes out when it passes its own real run. <i aria-hidden="true">→</i></span></a>
-      </nav>
+      <div>
+        <h2 class="serif">What it won't</h2>
+        <ul>
+          <li><i>no</i><b>No voice-over.</b><span>Nothing in the video is spoken.</span></li>
+          <li><i>no</i><b>No music.</b><span>It adds no track.</span></li>
+          <li><i>no</i><b>No screen recording of a live app.</b><span>It works from your screenshots.</span></li>
+          <li><i>no</i><b>No stock footage.</b><span>No stock clips and no stock photos go in.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="last" id="install" aria-labelledby="install-h">
+    <div class="in">
+      <h2 id="install-h" class="serif">Running in three steps.</h2>
+      <ol class="steps">
+        <li><i>1</i><b>Download and unzip.</b>You get one folder.</li>
+        <li><i>2</i><b>Copy it into your skills folder.</b>
+          <dl><dt>macOS, Linux</dt><dd><code>~/.claude/skills/</code></dd><dt>Windows</dt><dd><code>%USERPROFILE%\.claude\skills\</code></dd></dl></li>
+        <li><i>3</i><b>Ask Claude.</b>Point it at your screenshots.</li>
+      </ol>
+      <div class="sayit">
+        <div><p class="l">Say this to Claude</p><code>make a launch video for my app. screenshots are in ./screens</code></div>
+        <a class="btn" href="launch-video.zip" download>Download the skill <span aria-hidden="true">↓</span></a>
+        <p class="fine">.zip, 17 KB · free, MIT · needs Claude Code, Node 18+, Chrome and ffmpeg</p>
+      </div>
+      <footer class="out">
+        <span>A free skill by Nilo. New skills go up on X first.</span>
+        <nav aria-label="More from Nilo"><a href="../../#about">About Nilo</a><a href="../../#skills">All skills</a><a href="https://x.com/nilokray" rel="noopener noreferrer">@nilokray on X</a></nav>
+      </footer>
     </div>
   </section>
 
 </main>
-<footer class="end">
-  <div class="wrap">
-    <p class="word" aria-hidden="true">nilo<i></i></p>
-    <div class="row">
-      <p>Nilo builds free Claude skills and tests what's new in AI. New skills go up on X first, with the video the skill made.</p>
-      <a class="btn lime" href="https://x.com/nilokray" rel="noopener noreferrer">Follow @nilokray <span aria-hidden="true">→</span></a>
-    </div>
-    <nav class="foot" aria-label="Footer"><a href="../../#about">About</a><a href="../../#skills">Skills</a><a href="https://x.com/nilokray" rel="noopener noreferrer">X</a><small>Free and MIT licensed.</small></nav>
-  </div>
-</footer>
 </body>
 </html>
