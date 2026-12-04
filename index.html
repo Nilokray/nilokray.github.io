@@ -3,137 +3,230 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050506">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@nilokray">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./favicon.png" sizes="32x32">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="preload" href="./fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./page.css">
 <title>Nilo: free Claude skills, tested on real work</title>
-<meta name="description" content="Free Claude skills, each one run end to end on a real project before it's listed. Copy the folder into ~/.claude/skills and ask Claude.">
+<meta name="description" content="Free Claude skills, each one run end to end on a real project before it goes out. Download the folder, copy it into your skills folder and ask Claude. Plus the work Nilo's agents built with code.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nilokray.github.io/">
 <meta property="og:title" content="Free Claude skills, tested on real work">
 <meta property="og:description" content="Each skill is a folder you copy into ~/.claude/skills. Free and MIT licensed.">
 <meta property="og:image" content="https://nilokray.github.io/og.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@nilokray">
-<meta name="theme-color" content="#F3F3EE">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon.png" sizes="32x32">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="reel.css">
+<script src="app.js" defer></script>
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <a class="me" href="./"><img src="avatar.png" width="32" height="32" alt="">Nilo</a>
-    <nav class="tabs" aria-label="Main">
-      <a href="#skills" aria-current="page">Skills</a>
-      <a href="#tested">How it's tested</a>
-      <a href="#install">Install</a>
-    </nav>
-    <a class="x" href="https://x.com/nilokray" rel="noopener noreferrer">@nilokray</a>
-  </div>
-</header>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
+  <section id="hero" data-base="" aria-label="Nilo"><div class="sg-root" style="--sg-rgb:198,255,61"><div class="sg-wall" aria-hidden="true"></div><div class="sg-beams" aria-hidden="true"><i></i><i></i><i></i></div><div class="sg-floor" aria-hidden="true"></div><div class="sg-reel" role="group" aria-roledescription="carousel" aria-label="Work and skills. Showing launch-video, Free skill · NLK 001. Use the arrow keys." tabindex="0"><div class="sg-ring"><div class="sg-card sg-on" data-phase="2" style="transform:translate3d(0.0px,0,0.0px) rotateY(0.00deg) scale(1.0600);opacity:1;--sg-haze:0;--sg-a:1;--sg-c:198,255,61"><div class="sg-glow" aria-hidden="true"></div><div class="sg-face nr-vface"><video class="sg-img sg-vid" src="skills/launch-video/demo-vertical.mp4" poster="skills/launch-video/poster-vertical.jpg" loop="" playsInline="" preload="metadata" aria-hidden="true"></video><span class="sg-scrim" aria-hidden="true"></span><p class="sg-top"><span>01</span><span class="sg-live">out now</span></p><p class="sg-tag"><b>launch-video</b><span>Free skill · NLK 001</span></p><div class="sg-panel" aria-hidden="false"><div class="sg-ph sg-ph0"><p><i></i>1 · <!-- -->Spec</p><div><b>4–6 shots</b><em>one idea per shot</em></div></div><div class="sg-ph sg-ph1"><p><i></i>2 · <!-- -->Build</p><div><span class="sg-url">one HTML file</span><em>Rendered to MP4 by Chrome.</em></div></div><div class="sg-ph sg-ph2"><p><i></i>3 · <!-- -->Test run</p><div><b>19 s</b><em>video, 570 frames, 3 sizes</em></div></div></div><span class="sg-haze" aria-hidden="true"></span></div><div class="sg-mirror" aria-hidden="true"><span class="sg-img" style="background-image:url(&quot;skills/launch-video/poster-vertical.jpg&quot;);background-position:50% 100%"></span></div></div><div class="sg-card" style="transform:translate3d(278.2px,0,-34.2px) rotateY(14.00deg) scale(1.0000);opacity:1;--sg-haze:0.15;--sg-a:0;--sg-c:70,196,120"><div class="sg-glow" aria-hidden="true"></div><div class="sg-face"><span class="sg-img" style="background-image:url(&quot;work/fernday-2.jpg&quot;);background-position:71% 50%"></span><span class="sg-scrim" aria-hidden="true"></span><p class="sg-top"><span>02</span><span>sample</span></p><p class="sg-tag"><b>fernday</b><span>Sample app · iPhone</span></p><div class="sg-panel" aria-hidden="true"><div class="sg-ph sg-ph0"><p><i></i>1 · <!-- -->Screens</p><div><b>5</b><em>iPhone screens</em></div></div><div class="sg-ph sg-ph1"><p><i></i>2 · <!-- -->Drawn</p><div><span class="sg-url">7 SVG plants</span><em>Which plant is thirsty today.</em></div></div><div class="sg-ph sg-ph2"><p><i></i>3 · <!-- -->Video</p><div><b>19 s</b><em>launch video, 3 sizes</em></div></div></div><span class="sg-haze" aria-hidden="true"></span></div><div class="sg-mirror" aria-hidden="true"><span class="sg-img" style="background-image:url(&quot;work/fernday-2.jpg&quot;);background-position:71% 50%"></span></div></div><div class="sg-card" style="transform:translate3d(539.9px,0,-134.6px) rotateY(28.00deg) scale(1.0000);opacity:0.9090909090909091;--sg-haze:0.3;--sg-a:0;--sg-c:244,120,62"><div class="sg-glow" aria-hidden="true"></div><div class="sg-face"><span class="sg-img" style="background-image:url(&quot;work/duebird-2.jpg&quot;);background-position:70% 50%"></span><span class="sg-scrim" aria-hidden="true"></span><p class="sg-top"><span>03</span><span>sample</span></p><p class="sg-tag"><b>duebird</b><span>Sample app · web</span></p><div class="sg-panel" aria-hidden="true"><div class="sg-ph sg-ph0"><p><i></i>1 · <!-- -->Screens</p><div><b>4</b><em>web screens</em></div></div><div class="sg-ph sg-ph1"><p><i></i>2 · <!-- -->Flow</p><div><span class="sg-url">invoice #0142</span><em>Polite nudges go out for you.</em></div></div><div class="sg-ph sg-ph2"><p><i></i>3 · <!-- -->Video</p><div><b>18 s</b><em>launch video, 2 sizes</em></div></div></div><span class="sg-haze" aria-hidden="true"></span></div><div class="sg-mirror" aria-hidden="true"><span class="sg-img" style="background-image:url(&quot;work/duebird-2.jpg&quot;);background-position:70% 50%"></span></div></div><div class="sg-card" style="transform:translate3d(769.5px,0,-295.4px) rotateY(42.00deg) scale(1.0000);opacity:0;--sg-haze:0.44999999999999996;--sg-a:0;--sg-c:255,150,92"><div class="sg-glow" aria-hidden="true"></div><div class="sg-face"><span class="nr-art nr-kettle"><span class="nr-art-top">Kettle<em>pour 2 of 4</em></span><span class="nr-ring"><b>2:40</b><small>left</small></span><span class="nr-art-foot">150 g · slow circles</span></span><span class="sg-scrim" aria-hidden="true"></span><p class="sg-top"><span>04</span><span>concept</span></p><p class="sg-tag"><b>Kettle</b><span>Concept · pour-over timer</span></p><div class="sg-panel" aria-hidden="true"><div class="sg-ph sg-ph0"><p><i></i>1 · <!-- -->Idea</p><div><b>1</b><em>screen, one number</em></div></div><div class="sg-ph sg-ph1"><p><i></i>2 · <!-- -->Draw</p><div><span class="sg-url">CSS only</span><em>When to pour, how much, how far.</em></div></div><div class="sg-ph sg-ph2"><p><i></i>3 · <!-- -->Check</p><div><b>0</b><em>image files: it is all CSS</em></div></div></div><span class="sg-haze" aria-hidden="true"></span></div><div class="sg-mirror" aria-hidden="true"><span class="sg-img nr-flat nr-flat-kettle"></span></div></div><div class="sg-card" style="transform:translate3d(-769.5px,0,-295.4px) rotateY(-42.00deg) scale(1.0000);opacity:0;--sg-haze:0.44999999999999996;--sg-a:0;--sg-c:255,200,46"><div class="sg-glow" aria-hidden="true"></div><div class="sg-face"><span class="nr-art nr-platform"><span class="nr-art-top">Platform<em>Leeds</em></span><span class="nr-art-h">Your 07:42, from platform 4.</span><span class="nr-rows"><span><b>07:42</b><i>Leeds</i><u>3 min</u></span><span><b>07:58</b><i>York</i><u>19 min</u></span><span><b>08:10</b><i>Leeds</i><u>31 min</u></span></span></span><span class="sg-scrim" aria-hidden="true"></span><p class="sg-top"><span>05</span><span>concept</span></p><p class="sg-tag"><b>Platform</b><span>Concept · one commute</span></p><div class="sg-panel" aria-hidden="true"><div class="sg-ph sg-ph0"><p><i></i>1 · <!-- -->Idea</p><div><b>1</b><em>train that matters</em></div></div><div class="sg-ph sg-ph1"><p><i></i>2 · <!-- -->Draw</p><div><span class="sg-url">CSS only</span><em>Your 07:42, from platform 4.</em></div></div><div class="sg-ph sg-ph2"><p><i></i>3 · <!-- -->Check</p><div><b>0</b><em>image files: it is all CSS</em></div></div></div><span class="sg-haze" aria-hidden="true"></span></div><div class="sg-mirror" aria-hidden="true"><span class="sg-img nr-flat nr-flat-platform"></span></div></div><div class="sg-card" style="transform:translate3d(-539.9px,0,-134.6px) rotateY(-28.00deg) scale(1.0000);opacity:0.9090909090909091;--sg-haze:0.3;--sg-a:0;--sg-c:94,210,255"><div class="sg-glow" aria-hidden="true"></div><div class="sg-face"><span class="nr-art nr-lengths"><span class="nr-art-top">Lengths<em>22 of 30</em></span><span class="nr-dots"><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i></i><i></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-on"></i><i class="nr-next"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></span><span class="sg-scrim" aria-hidden="true"></span><p class="sg-top"><span>06</span><span>concept</span></p><p class="sg-tag"><b>Lengths</b><span>Concept · swim log</span></p><div class="sg-panel" aria-hidden="true"><div class="sg-ph sg-ph0"><p><i></i>1 · <!-- -->Idea</p><div><b>30</b><em>dots, one a day</em></div></div><div class="sg-ph sg-ph1"><p><i></i>2 · <!-- -->Draw</p><div><span class="sg-url">CSS only</span><em>Swim 23 is tomorrow.</em></div></div><div class="sg-ph sg-ph2"><p><i></i>3 · <!-- -->Check</p><div><b>0</b><em>image files: it is all CSS</em></div></div></div><span class="sg-haze" aria-hidden="true"></span></div><div class="sg-mirror" aria-hidden="true"><span class="sg-img nr-flat nr-flat-lengths"></span></div></div><div class="sg-card" style="transform:translate3d(-278.2px,0,-34.2px) rotateY(-14.00deg) scale(1.0000);opacity:1;--sg-haze:0.15;--sg-a:0;--sg-c:214,218,208"><div class="sg-glow" aria-hidden="true"></div><div class="sg-face"><span class="sg-img" style="background-image:url(&quot;work/avatar.jpg&quot;);background-position:50% 50%"></span><span class="sg-scrim" aria-hidden="true"></span><p class="sg-top"><span>07</span><span>brand</span></p><p class="sg-tag"><b>The ø_ mark</b><span>Brand · avatar and banner</span></p><div class="sg-panel" aria-hidden="true"><div class="sg-ph sg-ph0"><p><i></i>1 · <!-- -->Mark</p><div><b>ø_</b><em>Cascadia Mono</em></div></div><div class="sg-ph sg-ph1"><p><i></i>2 · <!-- -->Banner</p><div><span class="sg-url">1500 × 500</span><em>HTML, CSS and an SVG noise.</em></div></div><div class="sg-ph sg-ph2"><p><i></i>3 · <!-- -->Done</p><div><b>~5 min</b><em>with one round of fixes</em></div></div></div><span class="sg-haze" aria-hidden="true"></span></div><div class="sg-mirror" aria-hidden="true"><span class="sg-img" style="background-image:url(&quot;work/avatar.jpg&quot;);background-position:50% 50%"></span></div></div></div></div><div class="sg-smoke" aria-hidden="true"><i></i><i></i></div><canvas class="sg-dust" aria-hidden="true"></canvas><div class="sg-lens" aria-hidden="true"></div><header class="sg-nav"><a class="sg-brand" href="./" aria-label="Nilo, home"><span class="nr-mark" aria-hidden="true">ø<i></i></span>nilo</a><nav class="sg-links" aria-label="Main"><a href="work/">Work</a><a href="#about">About</a><a href="#skills">Skills</a></nav><a class="sg-mail" href="https://x.com/nilokray" rel="noopener noreferrer">@nilokray</a></header><div class="sg-copy"><p class="sg-eyebrow"><i aria-hidden="true"></i>launch-video is out · free, MIT</p><h1 class="sg-title"><span>Free Claude skills.</span> <span>Tested on real work.</span></h1><p class="sg-sub">Nilo is an AI engineer, app designer and web designer in London. He builds Claude skills, runs each one on a real project and gives it away free.</p><div class="sg-book" role="group" aria-label="Download launch-video"><p class="sg-book-l"><b>launch-video</b><span>.zip · 17 KB</span></p><div class="sg-slots" role="radiogroup" aria-label="Your computer"><button type="button" role="radio" aria-checked="true" class="sg-slot sg-on"><span>for</span><b>macOS</b></button><button type="button" role="radio" aria-checked="false" class="sg-slot"><span>for</span><b>Linux</b></button><button type="button" role="radio" aria-checked="false" class="sg-slot"><span>for</span><b>Windows</b></button></div><a class="sg-btn" href="skills/launch-video/launch-video.zip" download="">Download<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div><p class="nr-path" aria-live="polite">Unzip it into <code>~/.claude/skills/</code> and ask Claude. <a href="skills/launch-video/">How it was tested</a></p></div><div class="sg-under"><p class="sg-cap"><span>01<!-- --> / <!-- -->07</span><b>launch-video</b><em>Free skill: your app&#x27;s screens in, a launch video out</em></p><div class="sg-days" role="img" aria-label="Step 3 of 3: Test run"><p><span><i class="sg-in"></i><i class="sg-in"></i><i class="sg-in"></i><i class="sg-in"></i></span><em>Spec</em></p><p><span><i class="sg-in"></i><i class="sg-in"></i><i class="sg-in"></i><i class="sg-in"></i><i class="sg-in"></i><i class="sg-in"></i></span><em>Build</em></p><p class="sg-now"><span><i class="sg-in"></i><i class="sg-in"></i><i class="sg-in"></i><i class="sg-in"></i></span><em>Test run</em></p></div></div><p class="sg-hint" aria-hidden="true"><svg viewBox="0 0 22 12"><path d="M5 2 1.5 6 5 10M17 2l3.5 4L17 10M2 6h18" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"></path></svg>Drag the reel</p><p class="sg-proof"><b>9</b> skills built, 1 released · free, MIT</p></div></section>
 
-<main>
-  <section class="hero wrap">
-    <div>
-      <span class="eyebrow">Free Claude skills · tested</span>
-      <h1>Free Claude skills, tested on real work.</h1>
-      <p class="lead">Each one runs end to end on a real project before it's listed. <span class="pd">The video on the right</span><span class="ph">The video below</span> is launch-video's own output. Free and MIT.</p>
-      <div class="act">
-        <a class="btn" href="skills/launch-video/">Get launch-video <i aria-hidden="true">→</i></a>
-        <a class="more" href="#tested">How it was tested</a>
-      </div>
-    </div>
-    <figure class="panel">
-      <div class="phone">
-        <video src="skills/launch-video/demo-vertical.mp4#t=2" poster="skills/launch-video/poster-vertical-2s.jpg" autoplay muted loop playsinline preload="metadata" aria-label="launch-video's own output: a 19-second launch video for fernday, a sample plant-care app"></video>
-        <img src="skills/launch-video/poster-vertical-2s.jpg" width="720" height="1280" alt="A frame of launch-video's own output: fernday, a sample plant-care app">
-      </div>
-      <figcaption class="run">
-        <header><b>/launch-video</b><span>fernday</span></header>
-        <p class="big">5 screens → <span>19 s video</span></p>
-        <ul>
-          <li><em>01</em>read screens<s><span>5 png</span></s><u aria-label="done">✓</u></li>
-          <li><em>02</em>write script<s><span>5 shots</span></s><u aria-label="done">✓</u></li>
-          <li><em>03</em>build<s><span>1 html</span></s><u aria-label="done">✓</u></li>
-          <li><em>04</em>render<s><span>570 frames</span></s><u aria-label="done">✓</u></li>
-        </ul>
-      </figcaption>
-    </figure>
-  </section>
+  <section class="sec bone" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <header class="head">
+        <p class="kicker"><span>01</span>Work</p>
+        <h2 id="work-h">Made with code, by Nilo's agents.</h2>
+        <p class="lede">Apps, launch videos and a brand, built in HTML, CSS and SVG. No image models, no stock. Sample apps and concepts say so: none of it is client work.</p>
+      </header>
 
-  <section class="sec wrap" id="skills" aria-labelledby="skills-h">
-    <div class="head"><h2 id="skills-h">Skills</h2><p>1 live · 4 on the bench</p></div>
-    <ul class="cells">
-      <li class="live">
-        <a class="thumb" href="skills/launch-video/" tabindex="-1" aria-hidden="true"><img src="skills/launch-video/still-wide.jpg" width="1280" height="720" alt="" loading="lazy"></a>
-        <div class="txt">
-          <h3><a href="skills/launch-video/">launch-video</a> <span class="badge">New</span></h3>
-          <p>Your app's screens in, a 19-second launch video out.</p>
-          <p class="when"><b>When</b>you shipped something and the post needs a video.</p>
-          <a class="go" href="skills/launch-video/" aria-label="Get launch-video">Get it →</a>
+      <div class="index">
+        <div class="stage" aria-hidden="true">
+          <img class="first" src="work/fernday-2.jpg" width="1600" height="900" alt="" loading="lazy">
         </div>
-      </li>
-      <li>
-        <h3>model-picker <span class="badge next">Up next</span></h3>
-        <p>Claude picks the model by quality, price and speed, from Artificial Analysis data.</p>
-        <p class="when"><b>When</b>a new model is out and you want to know if it's worth switching.</p>
-      </li>
-      <li>
-        <h3>app-store-shots <span class="badge soon">Soon</span></h3>
-        <p>Store screenshots from your real screens, designed with code.</p>
-        <p class="when"><b>When</b>your app is ready and the store listing isn't.</p>
-      </li>
-      <li>
-        <h3>hig-check <span class="badge soon">Soon</span></h3>
-        <p>A design review against Apple's guidelines, with the rule behind each fix.</p>
-        <p class="when"><b>When</b>you want a second pair of eyes before you submit.</p>
-      </li>
-      <li>
-        <h3>ai-brief <span class="badge soon">Soon</span></h3>
-        <p>A model release in, one minute on what changed, what it costs and whether to switch.</p>
-        <p class="when"><b>When</b>a launch post says "state of the art" and you want the numbers.</p>
-      </li>
-    </ul>
-    <div class="strip"><p><b>Next on the bench.</b> New skills go up on X first, with the video the skill made.</p><a href="https://x.com/nilokray" rel="noopener noreferrer">Follow @nilokray →</a></div>
-  </section>
-
-  <section class="sec wrap" id="tested" aria-labelledby="tested-h">
-    <div class="head"><h2 id="tested-h">How it's tested</h2><p class="say">Three promises every skill on this page keeps.</p></div>
-    <ul class="proofs">
-      <li><h3>Run on a real project first</h3><p>Before a skill is listed, it does its whole job on a real project, not a toy prompt.</p><p class="proof">fernday · 5 screens · run 3 Dec</p></li>
-      <li><h3>The demo is the output</h3><p>Every video and image on a skill's page was made by that skill. Nothing re-cut by hand.</p><figure><img src="skills/launch-video/poster-wide.jpg" width="171" height="96" alt="A frame from launch-video's demo.mp4" loading="lazy"><figcaption>frame from demo.mp4</figcaption></figure></li>
-      <li><h3>Measured, limits included</h3><p>Render times and sizes are measured, and what it can't do is written down too.</p><p class="proof">139 s render · measured on Windows</p></li>
-    </ul>
-  </section>
-
-  <section class="sec wrap" id="install" aria-labelledby="install-h">
-    <div class="panel install">
-      <div>
-        <h2 id="install-h">Running in a minute.</h2>
-        <ol class="steps">
-          <li><span>Download the folder from the skill's page, or clone the repo.</span></li>
-          <li><span>Copy it into your skills folder.<span class="paths"><small>macOS / Linux</small><code>~/.claude/skills/</code><small>Windows</small><code>%USERPROFILE%\.claude\skills\</code></span></span></li>
-          <li><span>Ask Claude in plain words. You need Claude Code; each skill lists anything else.</span></li>
+        <ol class="rows">
+          <li>
+            <a href="work/#fernday">
+              <span class="n">01</span><b>fernday</b><span class="what">A calm plant-care app. Five iPhone screens and the launch video that became launch-video's demo.</span><span class="tag">Sample app</span>
+              <img class="big" src="work/fernday-2.jpg" width="1600" height="900" alt="fernday's water sheet: one tap marks Mabel as watered" loading="lazy">
+            </a>
+          </li>
+          <li>
+            <a href="work/#duebird">
+              <span class="n">02</span><b>duebird</b><span class="what">Invoices that chase themselves, then stop the moment the client pays.</span><span class="tag">Sample app</span>
+              <img class="big" src="work/duebird-2.jpg" width="1600" height="900" alt="duebird's invoice 0142 stamped paid, beside what happened to it" loading="lazy">
+            </a>
+          </li>
+          <li>
+            <a href="work/#kettle">
+              <span class="n">03</span><b>Kettle</b><span class="what">A pour-over timer you can read from across the kitchen.</span><span class="tag">Concept</span>
+              <span class="big drawn d-kettle" role="img" aria-label="Kettle's one screen: pour 2 of 4, 2:40 left"><i>2:40</i><small>pour 2 of 4 · 150 g</small></span>
+            </a>
+          </li>
+          <li>
+            <a href="work/#platform">
+              <span class="n">04</span><b>Platform</b><span class="what">A departures board for one commute and nothing else.</span><span class="tag">Concept</span>
+              <span class="big drawn d-platform" role="img" aria-label="Platform's board: your 07:42 from platform 4"><i>07:42</i><small>Leeds · platform 4 · 3 min</small></span>
+            </a>
+          </li>
+          <li>
+            <a href="work/#lengths">
+              <span class="n">05</span><b>Lengths</b><span class="what">A swim log where every session is a dot.</span><span class="tag">Concept</span>
+              <span class="big drawn d-lengths" role="img" aria-label="Lengths: 22 of 30 swims this month"><i>22/30</i><small>swim 23 is tomorrow</small></span>
+            </a>
+          </li>
+          <li>
+            <a href="work/#brand">
+              <span class="n">06</span><b>The ø_ mark</b><span class="what">Nilo's avatar and X banner, in Cascadia Mono, about five minutes.</span><span class="tag">Brand</span>
+              <img class="big" src="work/avatar.jpg" width="800" height="800" alt="Nilo's avatar: a slashed zero and a lime cursor" loading="lazy">
+            </a>
+          </li>
         </ol>
       </div>
-      <div class="term">
-        <header aria-hidden="true"><i></i><i></i><i></i></header>
-<pre><span class="p">&gt; </span>make a launch video for my app.
-  screenshots are in ./screens</pre>
-        <a class="btn" href="skills/launch-video/">Get launch-video <i aria-hidden="true">→</i></a>
+      <p class="cta"><a class="btn dark" href="work/">Open the portfolio <span aria-hidden="true">→</span></a><span>Each piece with what was made, how, and what is made up.</span></p>
+    </div>
+  </section>
+
+  <section class="sec lit" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <header class="head">
+        <p class="kicker"><span>02</span>About</p>
+        <h2 id="about-h">Nilo directs the agents. The agents write the code.</h2>
+        <p class="lede">Nilo is an anonymous AI engineer, app designer and web designer in London. He builds Claude skills, folders of instructions and scripts for Claude Code, gives them away free under MIT and tests what's new in AI.</p>
+      </header>
+
+      <ul class="totals" aria-label="Studio totals">
+        <li><b>40+</b> <span>screens designed in code</span></li>
+        <li><b>12</b> <span>launch videos rendered</span></li>
+        <li><b>9</b> <span>skills built, 1 released</span></li>
+      </ul>
+
+      <div class="about-grid">
+        <dl class="file" aria-label="Nilo in short">
+          <div><dt>Handle</dt><dd><a href="https://x.com/nilokray" rel="noopener noreferrer">@nilokray on X</a></dd></div>
+          <div><dt>Based in</dt><dd>London</dd></div>
+          <div><dt>Works as</dt><dd>AI engineer, app designer, web designer</dd></div>
+          <div><dt>Gives away</dt><dd>Claude skills, free under MIT</dd></div>
+          <div><dt>Built with</dt><dd>Claude Code, HTML, CSS, SVG</dd></div>
+          <div><dt>Never uses</dt><dd>Image models, stock</dd></div>
+        </dl>
+        <ol class="method" aria-label="How he works">
+          <li><span>01</span><b>He directs.</b><p>Nilo sets the job and directs AI agents in Claude Code.</p></li>
+          <li><span>02</span><b>The agents write the code.</b><p>Every pixel on this site is HTML, CSS and SVG. No image models, no stock.</p></li>
+          <li><span>03</span><b>Tested, then listed.</b><p>Nothing is listed until it has done its whole job on a real project.</p></li>
+        </ol>
       </div>
+    </div>
+  </section>
+
+  <section class="sec night" id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <header class="head">
+        <p class="kicker"><span>03</span>Skills</p>
+        <h2 id="skills-h">One skill is out. The rest are still being tested.</h2>
+        <p class="lede">Free and MIT. A skill is a folder: drop it into your skills folder and ask Claude in plain words.</p>
+      </header>
+
+      <article class="release" aria-labelledby="lv-h">
+        <div class="rel-copy">
+          <p class="live"><i aria-hidden="true"></i>NLK 001 · out 3 Dec</p>
+          <h3 id="lv-h">launch-video</h3>
+          <p class="say">Your app's screens in, a 19-second launch video out. Claude writes the script, builds the video as one HTML file and renders it to MP4.</p>
+          <ul class="facts" aria-label="Measured on the test run">
+            <li><b>19 s</b><span>video</span></li>
+            <li><b>570</b><span>frames</span></li>
+            <li><b>139 s</b><span>to render, Windows PC</span></li>
+          </ul>
+          <p class="acts"><a class="btn lime" href="skills/launch-video/launch-video.zip" download>Download the skill <span aria-hidden="true">↓</span></a><a class="more" href="skills/launch-video/">How it was tested</a></p>
+          <p class="fine">.zip, 17 KB. Needs Claude Code, Node 18+, Chrome and ffmpeg.</p>
+        </div>
+        <div class="rel-run" id="process"><div class="rtp-root rtp-route" style="--rtp-a:#c6ff3d;--rtp-ai:#0f0f10;--rtp-p:0.3333;--rtp-d:0ms" role="group" aria-label="How launch-video got out: Done"><style>
+.rtp-root{--rtp-ink:#efece6;--rtp-mut:#86837c;--rtp-line:rgba(239,236,230,.2);position:relative;width:min(100%,400px);margin:0 auto;color:var(--rtp-ink);
+  font-family:inherit;font-size:14px;line-height:1.3;-webkit-font-smoothing:antialiased;user-select:none}
+.rtp-root,.rtp-root *,.rtp-root *::before,.rtp-root *::after{box-sizing:border-box}
+.rtp-root :where(button){font:inherit;color:inherit;background:none;border:0;margin:0;padding:0;cursor:pointer;-webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent}
+.rtp-root svg{display:block;max-width:none}
+.rtp-root button:focus-visible{outline:2px solid var(--rtp-a);outline-offset:2px}
+.rtp-head,.rtp-pill,.rtp-detail,.rtp-foot{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.rtp-head{display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:.08em;color:var(--rtp-mut)}
+.rtp-job{display:flex;align-items:center;gap:7px}
+.rtp-job i{width:6px;height:6px;border-radius:50%;background:var(--rtp-a);animation:rtp-blink 1s steps(1) infinite}
+.rtp-job i[data-s="Done"]{animation:none}
+.rtp-clock{font-variant-numeric:tabular-nums;color:var(--rtp-ink)}
+.rtp-title{margin:6px 0 18px;font-size:22px;font-weight:600;letter-spacing:-.035em;line-height:1.1}
+.rtp-map{position:relative;width:100%}
+.rtp-map svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none}
+.rtp-base{stroke:var(--rtp-line);stroke-width:1.2;stroke-dasharray:2 4;vector-effect:non-scaling-stroke}
+.rtp-lit{stroke:var(--rtp-a);stroke-width:1.8;stroke-dasharray:1 1;stroke-dashoffset:calc(1 - var(--rtp-p));vector-effect:non-scaling-stroke;
+  transition:stroke-dashoffset var(--rtp-d) linear}
+.rtp-tail{stroke:var(--rtp-a);stroke-width:1.8;stroke-dasharray:1 1;stroke-dashoffset:1;vector-effect:non-scaling-stroke;opacity:.6}
+.rtp-tail.rtp-on{stroke-dashoffset:0;transition:stroke-dashoffset .9s cubic-bezier(.4,0,.2,1)}
+.rtp-stage{position:absolute;width:22%;transform:translateY(-50%)}
+.rtp-route .rtp-stage{width:22%}
+.rtp-pill{display:flex;align-items:center;gap:7px;width:100%;height:26px;padding:0 10px;border-radius:99px;background:#0f0f10;font-size:10px;letter-spacing:.08em;color:var(--rtp-mut);
+  box-shadow:inset 0 0 0 1px var(--rtp-line);transition:background-color .3s,color .3s,box-shadow .3s,transform .4s cubic-bezier(.3,1.5,.5,1)}
+.rtp-pill:hover{transform:scale(1.05)}
+.rtp-pill:active{transform:scale(.97)}
+.rtp-pill i{flex:none;width:10px;height:10px;border-radius:50%;box-shadow:inset 0 0 0 1.5px currentColor;opacity:.6;position:relative}
+[data-s="run"] .rtp-pill{background:var(--rtp-a);color:var(--rtp-ai);box-shadow:none;transform:scale(1.06)}
+[data-s="run"] .rtp-pill i{opacity:1;box-shadow:inset 0 0 0 1.5px currentColor;border-top-color:transparent;animation:rtp-spin .8s linear infinite;
+  background:conic-gradient(from 0deg,transparent 0 70%,currentColor 70% 100%);-webkit-mask:radial-gradient(circle,transparent 3px,#000 3.5px);mask:radial-gradient(circle,transparent 3px,#000 3.5px)}
+[data-s="done"] .rtp-pill{color:var(--rtp-ink);box-shadow:inset 0 0 0 1px var(--rtp-a)}
+[data-s="done"] .rtp-pill i{opacity:1;background:var(--rtp-a);box-shadow:none}
+[data-s="done"] .rtp-pill i::after{content:"";position:absolute;left:3.4px;top:1.6px;width:3px;height:5px;border:solid var(--rtp-ai);border-width:0 1.4px 1.4px 0;transform:rotate(40deg)}
+.rtp-detail{position:absolute;left:2px;top:calc(100% + 8px);width:170%;white-space:nowrap;display:grid;font-size:9.5px;line-height:1.35;letter-spacing:.02em}
+.rtp-detail>span{grid-area:1/1;transition:opacity .3s,transform .45s cubic-bezier(.2,.8,.2,1)}
+.rtp-run{color:var(--rtp-mut);opacity:0;transform:translateY(4px)}
+.rtp-run::after{content:"";display:inline-block;width:5px;height:9px;margin-left:3px;vertical-align:-1px;background:var(--rtp-a);animation:rtp-blink .6s steps(1) infinite}
+.rtp-res{color:var(--rtp-ink);opacity:0;transform:translateY(4px)}
+[data-s="run"] .rtp-run{opacity:1;transform:none}
+[data-s="done"] .rtp-res{opacity:1;transform:none}
+[data-s="wait"] .rtp-detail::before{content:"";grid-area:1/1;align-self:center;width:60%;height:5px;border-radius:3px;background:rgba(239,236,230,.07)}
+.rtp-column .rtp-stage{width:22%}
+.rtp-route .rtp-stage:last-child .rtp-detail{left:auto;right:0;justify-items:end;text-align:right}
+.rtp-column .rtp-detail{left:calc(100% + 18px);top:50%;width:200%;transform:translateY(-50%)}
+.rtp-foot{display:flex;align-items:center;gap:12px;margin-top:22px;font-size:10px;letter-spacing:.06em}
+.rtp-route .rtp-foot{margin-top:38px}
+.rtp-bar{flex:1;display:flex;gap:4px}
+.rtp-bar i{flex:1;height:4px;border-radius:2px;background:rgba(239,236,230,.1);overflow:hidden;position:relative}
+.rtp-bar i::after{content:"";position:absolute;inset:0;background:var(--rtp-a);transform-origin:left;transform:scaleX(0)}
+.rtp-bar i[data-s="run"]::after{transform:scaleX(1);transition:transform var(--rtp-sd) linear}
+.rtp-bar i[data-s="done"]::after{transform:scaleX(1)}
+.rtp-foot b{font-weight:500;font-variant-numeric:tabular-nums;width:4ch;text-align:right}
+.rtp-again{height:24px;padding:0 10px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--rtp-line);color:var(--rtp-mut);transition:color .2s,box-shadow .2s}
+.rtp-again:hover{color:var(--rtp-ink);box-shadow:inset 0 0 0 1px var(--rtp-ink)}
+@keyframes rtp-spin{to{transform:rotate(360deg)}}
+@keyframes rtp-blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.rtp-root *,.rtp-root *::before,.rtp-root *::after{animation:none!important;transition:none!important}}
+</style><div class="rtp-head"><span class="rtp-job"><i data-s="Running" aria-hidden="true"></i>NLK 001<!-- --> · <!-- -->RUNNING</span><span class="rtp-clock" aria-hidden="true">00:00.0</span></div><p class="rtp-title">How launch-video got out</p><div class="rtp-map" style="aspect-ratio:400 / 150"><svg viewBox="0 0 400 150" aria-hidden="true"><path class="rtp-base" d="M -30 22 H 44 H 90 Q 96 22 96 28 V 92 Q 96 98 102 98 H 148 H 194 Q 200 98 200 92 V 28 Q 200 22 206 22 H 252 H 298 Q 304 22 304 28 V 92 Q 304 98 310 98 H 356 H 430"></path><path class="rtp-lit" d="M 44 22 H 90 Q 96 22 96 28 V 92 Q 96 98 102 98 H 148 H 194 Q 200 98 200 92 V 28 Q 200 22 206 22 H 252 H 298 Q 304 22 304 28 V 92 Q 304 98 310 98 H 356" pathLength="1"></path><path class="rtp-tail" d="M 356 98 H 430" pathLength="1"></path></svg><div class="rtp-stage" data-s="done" style="left:0.000%;top:14.667%"><button type="button" class="rtp-pill"><i aria-hidden="true"></i>SPEC</button><span class="rtp-detail"><span class="rtp-run">writing a spec</span><span class="rtp-res">4–6 shots</span></span></div><div class="rtp-stage" data-s="run" style="left:26.000%;top:65.333%"><button type="button" class="rtp-pill" aria-current="step"><i aria-hidden="true"></i>BUILD</button><span class="rtp-detail" aria-live="polite"><span class="rtp-run">building the scenes</span><span class="rtp-res">one HTML file per video</span></span></div><div class="rtp-stage" data-s="wait" style="left:52.000%;top:14.667%"><button type="button" class="rtp-pill"><i aria-hidden="true"></i>TEST</button><span class="rtp-detail"><span class="rtp-run">rendering</span><span class="rtp-res">570 frames</span></span></div><div class="rtp-stage" data-s="wait" style="left:78.000%;top:65.333%"><button type="button" class="rtp-pill"><i aria-hidden="true"></i>LISTED</button><span class="rtp-detail"><span class="rtp-run">zipping the folder</span><span class="rtp-res">MIT · 17 KB zip</span></span></div></div><div class="rtp-foot"><span class="rtp-bar" aria-hidden="true"><i data-s="done" style="--rtp-sd:1625ms"></i><i data-s="run" style="--rtp-sd:2125ms"></i><i data-s="wait" style="--rtp-sd:2500ms"></i><i data-s="wait" style="--rtp-sd:1375ms"></i></span><b>0%</b><button type="button" class="rtp-again">Run again</button></div></div></div>
+      </article>
+
+      <div class="bench">
+        <h3>On the bench</h3>
+        <ul aria-label="Areas on the bench">
+          <li><span>area</span><b>Video editing</b></li>
+          <li><span>area</span><b>Web design</b></li>
+          <li><span>area</span><b>App design</b></li>
+          <li><span>area</span><b>Design review</b></li>
+        </ul>
+        <p class="note">No names and no dates yet. Each one comes out when it passes its own real run, and goes up on X first.</p>
+      </div>
+
+      <ol class="install" aria-label="Install a skill">
+        <li><span>1</span><b>Download and unzip.</b> You get one folder.</li>
+        <li><span>2</span><b>Copy it into your skills folder.</b> <code>~/.claude/skills/</code> on macOS and Linux, <code>%USERPROFILE%\.claude\skills\</code> on Windows.</li>
+        <li><span>3</span><b>Ask Claude.</b> <code>make a launch video for my app. screenshots are in ./screens</code></li>
+      </ol>
     </div>
   </section>
 </main>
 
-<footer>
+<footer class="end">
   <div class="wrap">
-    <p class="word" aria-hidden="true">tested.</p>
-    <p>Nilo builds free Claude skills and tests what's new in AI. Nothing goes on this page until it has done its whole job on real work.</p>
-    <nav aria-label="Footer"><a href="#skills">Skills</a><a href="https://x.com/nilokray" rel="noopener noreferrer">X · @nilokray</a></nav>
-    <small>Free and MIT licensed.</small>
+    <p class="word" aria-hidden="true">nilo<i></i></p>
+    <div class="row">
+      <p>Nilo builds free Claude skills and tests what's new in AI. New skills go up on X first, with the video the skill made.</p>
+      <a class="btn lime" href="https://x.com/nilokray" rel="noopener noreferrer">Follow @nilokray <span aria-hidden="true">→</span></a>
+    </div>
+    <nav class="foot" aria-label="Footer"><a href="./work/">Work</a><a href="./#about">About</a><a href="./#skills">Skills</a><a href="https://x.com/nilokray" rel="noopener noreferrer">X</a><small>Free and MIT licensed.</small></nav>
   </div>
 </footer>
 </body>
