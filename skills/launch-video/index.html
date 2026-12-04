@@ -13,7 +13,7 @@
 <link rel="icon" href="../../favicon.png" sizes="32x32">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <title>launch-video: a free Claude skill that turns your app's screens into a launch video | Nilo</title>
-<meta name="description" content="A free Claude skill by Nilo: your app's screens in, a 19-second launch video out. Tested on a real run: 570 frames, 201 s to render on a Windows PC. .zip 17 KB, MIT.">
+<meta name="description" content="A free Claude skill by Nilo: your app's screens in, a 19-second launch video out. Tested on a real run: 570 frames, 208 s to render on a Windows PC. .zip 21 KB, MIT.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="launch-video: a free Claude skill by Nilo">
 <meta property="og:description" content="Your app's screens in, a 19-second launch video out. Tested on a real run before it was listed.">
@@ -31,14 +31,15 @@
       <div class="copy">
         <p class="say">Your app's screens in. <em>A 19-second launch video out.</em></p>
         <p class="acts"><a class="btn" href="launch-video.zip" download>Download the skill <span aria-hidden="true">↓</span></a><a class="more" href="#cut">See the 19 seconds</a></p>
-        <p class="fine">.zip, 17 KB · MIT · needs Claude Code, Node 18+, Chrome and ffmpeg</p>
+        <p class="fine">.zip, 21 KB · MIT · needs Claude Code, Node 18+, Chrome and ffmpeg</p>
       </div>
       <figure class="film">
         <div class="frame">
           <video src="demo-vertical.mp4" poster="poster-vertical.jpg" width="720" height="1280" autoplay muted loop playsinline disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate noremoteplayback nofullscreen" preload="metadata" aria-label="The 19-second vertical launch video the skill made for lowsun, a sample app about good light"></video>
           <img src="poster-vertical.jpg" width="720" height="1280" alt="A frame of the 19-second vertical launch video the skill made for lowsun, a sample app about good light">
+          <button class="snd" type="button" aria-pressed="false"><svg viewBox="0 0 18 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.8h2.6L9 3.6v10.8L5.1 11.2H2.5z" fill="currentColor"/><path class="w" d="M11.6 6.6a3.4 3.4 0 0 1 0 4.8M13.7 4.6a6.2 6.2 0 0 1 0 8.8"/></svg><span>Play with sound</span></button>
         </div>
-        <figcaption>Made by the skill, 9:16. lowsun is a sample app, designed to film this demo.</figcaption>
+        <figcaption>Made by the skill, 9:16, sound included. lowsun is a sample app, designed to film this demo.</figcaption>
       </figure>
       <hr class="rule">
       <h1 id="h1" class="serif">launch-video</h1>
@@ -66,15 +67,15 @@
       <p class="lede">Nothing goes up until it has done its whole job on a real project. This run was lowsun, on 4 Dec 2026.</p>
       <ul class="figs" aria-label="Measured on the run, 4 Dec 2026">
         <li><b>5</b><span>iPhone screens in</span></li>
-        <li><b>19<small>s</small></b><span>of video out, in 3 sizes</span></li>
+        <li><b>19<small>s</small></b><span>of video out, in 3 sizes, with sound</span></li>
         <li><b>570</b><span>frames, 30 a second</span></li>
-        <li><b>201<small>s</small></b><span>to render 9:16, Windows PC</span></li>
+        <li><b>208<small>s</small></b><span>to render 9:16, Windows PC</span></li>
       </ul>
       <ol class="how">
         <li><h3>Spec</h3><p>The job in one line: your app's screens in, a 19-second launch video out.</p></li>
         <li><h3>Build</h3><p>Claude Code wrote it: one folder of instructions and scripts.</p></li>
-        <li><h3>Test</h3><p>The run above. Chrome renders each frame and ffmpeg writes the MP4.</p></li>
-        <li><h3>Listed</h3><p>It did the whole job, so it is NLK 001. The .zip is 17 KB.</p></li>
+        <li><h3>Test</h3><p>The run above. Chrome renders each frame, the code makes the sound and ffmpeg writes the MP4.</p></li>
+        <li><h3>Listed</h3><p>It did the whole job, so it is NLK 001. The .zip is 21 KB.</p></li>
       </ol>
     </div>
   </section>
@@ -99,14 +100,15 @@
           <li><i>1</i><b>Reads your screens.</b><span>Claude looks at the screenshots of your app.</span></li>
           <li><i>2</i><b>Writes a script.</b><span>4 to 6 shots, one idea per shot.</span></li>
           <li><i>3</i><b>Builds the video as one HTML file.</b><span>The whole video is that one file.</span></li>
-          <li><i>4</i><b>Renders it to MP4.</b><span>Chrome renders the file, ffmpeg writes the MP4.</span></li>
+          <li><i>4</i><b>Adds the sound.</b><span>A whoosh on a cut, a tap on a press, a chime on the end card. Made by code, 9 cues in this video.</span></li>
+          <li><i>5</i><b>Renders it to MP4.</b><span>Chrome renders the file, ffmpeg writes the MP4.</span></li>
         </ol>
       </div>
       <div>
         <h2 class="serif">What it won't</h2>
         <ul>
           <li><i>no</i><b>No voice-over.</b><span>Nothing in the video is spoken.</span></li>
-          <li><i>no</i><b>No music.</b><span>It adds no track.</span></li>
+          <li><i>no</i><b>No stock music.</b><span>Every sound is made by code. No track is downloaded.</span></li>
           <li><i>no</i><b>No screen recording of a live app.</b><span>It works from your screenshots.</span></li>
           <li><i>no</i><b>No stock footage.</b><span>No stock clips and no stock photos go in.</span></li>
         </ul>
@@ -126,7 +128,7 @@
       <div class="sayit">
         <div><p class="l">Say this to Claude</p><code>make a launch video for my app. screenshots are in ./screens</code></div>
         <a class="btn" href="launch-video.zip" download>Download the skill <span aria-hidden="true">↓</span></a>
-        <p class="fine">.zip, 17 KB · free, MIT · needs Claude Code, Node 18+, Chrome and ffmpeg</p>
+        <p class="fine">.zip, 21 KB · free, MIT · needs Claude Code, Node 18+, Chrome and ffmpeg</p>
       </div>
       <footer class="out">
         <span>A free skill by Nilo. New skills go up on X first.</span>

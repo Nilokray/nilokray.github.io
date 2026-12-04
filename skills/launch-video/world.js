@@ -35,4 +35,11 @@
   window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(paint, 150); });
   var v = document.querySelector('.film video');
   if (v) v.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+  // Sound stays off until the visitor asks for it. The button is the only control the video has.
+  var b = document.querySelector('.snd');
+  if (v && b) b.addEventListener('click', function () {
+    var on = v.muted; v.muted = !on;
+    if (on) { v.volume = 1; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.querySelector('span').textContent = on ? 'Sound is on' : 'Play with sound';
+  });
 })();
