@@ -108,3 +108,7 @@ code { font: 400 14px var(--mono); overflow-wrap: anywhere; }
   .lv-still { display: block !important; }
   .lv-on a { transition: none; }
 }
+
+/* the demo plays by itself and takes no clicks: no controls, no menu, so no download and no speed change from the page */
+.lv-screen video { pointer-events: none; }
+.lv-screen img { display: block; width: 100%; height: 100%; object-fit: cover; }
